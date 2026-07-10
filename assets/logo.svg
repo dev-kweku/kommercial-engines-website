@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="keLogoTitle">
+  <title id="keLogoTitle">Kommercial Engines badge logo</title>
+  <defs>
+    <linearGradient id="keSteel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef1f4"/>
+      <stop offset="0.5" stop-color="#a9b2bc"/>
+      <stop offset="1" stop-color="#6b7580"/>
+    </linearGradient>
+    <linearGradient id="keGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f3c15b"/>
+      <stop offset="1" stop-color="#d9971f"/>
+    </linearGradient>
+    <path id="keArcTop" d="M 38 88 A 72 72 0 0 1 182 88"/>
+  </defs>
+
+  <!-- outer ring -->
+  <circle cx="110" cy="110" r="106" fill="#0b0d0f"/>
+  <circle cx="110" cy="110" r="106" fill="none" stroke="#d21f2f" stroke-width="5"/>
+  <circle cx="110" cy="110" r="96" fill="none" stroke="#e8a93b" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- checkered flag band -->
+  <g opacity="0.9">
+    <clipPath id="keClip"><circle cx="110" cy="110" r="96"/></clipPath>
+    <g clip-path="url(#keClip)">
+      <g transform="translate(0,26)">
+        <!-- checker rows -->
+        <g fill="#f4f4f4">
+          <rect x="0" y="0" width="12" height="12"/><rect x="24" y="0" width="12" height="12"/><rect x="48" y="0" width="12" height="12"/><rect x="72" y="0" width="12" height="12"/><rect x="96" y="0" width="12" height="12"/><rect x="120" y="0" width="12" height="12"/><rect x="144" y="0" width="12" height="12"/><rect x="168" y="0" width="12" height="12"/><rect x="192" y="0" width="12" height="12"/>
+          <rect x="12" y="12" width="12" height="12"/><rect x="36" y="12" width="12" height="12"/><rect x="60" y="12" width="12" height="12"/><rect x="84" y="12" width="12" height="12"/><rect x="108" y="12" width="12" height="12"/><rect x="132" y="12" width="12" height="12"/><rect x="156" y="12" width="12" height="12"/><rect x="180" y="12" width="12" height="12"/>
+        </g>
+        <rect x="0" y="0" width="220" height="24" fill="#111" opacity="0.001"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- arched wordmark -->
+  <text font-family="Oswald, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3" fill="url(#keGold)">
+    <textPath href="#keArcTop" startOffset="50%" text-anchor="middle">KOMMERCIAL</textPath>
+  </text>
+
+  <!-- center piston illustration -->
+  <g transform="translate(110,118)">
+    <rect x="-19" y="-46" width="38" height="14" rx="3" fill="url(#keSteel)" stroke="#40474f" stroke-width="1.5"/>
+    <rect x="-15" y="-33" width="30" height="34" rx="4" fill="url(#keSteel)" stroke="#40474f" stroke-width="1.5"/>
+    <rect x="-15" y="-27" width="30" height="4" fill="#3d434a" opacity="0.6"/>
+    <rect x="-15" y="-17" width="30" height="4" fill="#3d434a" opacity="0.6"/>
+    <rect x="-5" y="1" width="10" height="30" fill="url(#keSteel)" stroke="#40474f" stroke-width="1.5"/>
+    <circle cx="0" cy="38" r="10" fill="none" stroke="url(#keSteel)" stroke-width="5"/>
+  </g>
+
+  <!-- bottom ribbon -->
+  <g transform="translate(110,178)">
+    <path d="M -78 0 L -58 -14 L 58 -14 L 78 0 L 58 14 L -58 14 Z" fill="#d21f2f" stroke="#8f1420" stroke-width="1.5"/>
+    <text x="0" y="6" font-family="Oswald, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1" fill="#fff" text-anchor="middle">ENGINES</text>
+  </g>
+
+  <!-- tagline -->
+  <text x="110" y="200" font-family="Oswald, Arial, sans-serif" font-size="9" letter-spacing="1.5" fill="#e8a93b" text-anchor="middle">WE POWER YOUR HUSTLE</text>
+</svg>
